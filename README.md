@@ -1,60 +1,32 @@
-
-<!-- ===================================================== -->
-<!--                     PROFILE HEADER                    -->
-<!-- ===================================================== -->
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4338CA,100:06B6D4&height=230&section=header&text=Navaneet%20Kumar%20Ediga&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%2FML%20Engineer%20%26%20Data%20Scientist&descAlignY=56&descSize=22" width="100%" />
+  <img src="./assets/header.svg" alt="Navaneet Kumar Ediga Header" width="100%" />
 </p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=AI+Engineer+%26+Data+Scientist;Generative+AI+%7C+LLMs+%7C+SLMs;Agentic+AI+%7C+Advanced+RAG;Machine+Learning+%7C+Deep+Learning;Building+Intelligent+AI+Applications" alt="Typing SVG" />
-</p>
-
-<h4 align="center">
-  M.S. Data Science | Stevens Institute of Technology
-</h4>
-
-<!-- SOCIAL LINKS -->
 
 <p align="center">
   <a href="https://navaneet-kumar-ediga-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/PORTFOLIO-6D5EF3?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/navaneetkumarediga/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://www.kaggle.com/enavaneetkumar">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
+    <img src="https://img.shields.io/badge/KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
   </a>
   <a href="mailto:navaneetkumarediga@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/Navneetkumar353">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Navneetkumar353&label=Profile%20Views&color=6366f1&style=flat-square"/>
-  <img src="https://img.shields.io/github/followers/Navneetkumar353?label=Followers&style=flat-square&color=0891b2"/>
-  <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-7C3AED?style=flat-square"/>
 </p>
 
 ---
 
-<!-- ===================================================== -->
-<!--                       ABOUT ME                        -->
-<!-- ===================================================== -->
+## 🧑‍💻 About Me
 
-## 👨‍💻 About Me
+I am an **AI/ML Engineer & Data Scientist** with a Master's degree in Data Science from Stevens Institute of Technology, USA.
 
-I am an **AI/ML Engineer and Data Scientist** with a Master's degree in Data Science from Stevens Institute of Technology, USA.
-
-I am passionate about developing intelligent applications using Machine Learning, Deep Learning, Generative AI and Agentic AI. My interests lie in building end-to-end AI systems, integrating language models, designing retrieval pipelines and developing practical AI solutions for real-world problems.
+I am passionate about building intelligent applications using Machine Learning, Deep Learning, Generative AI and Agentic AI. My interests lie in building end-to-end AI systems, integrating language models, designing retrieval pipelines and developing practical AI solutions for real-world problems.
 
 - 🎓 **Education:** M.S. Data Science, Stevens Institute of Technology
-- 🌍 **Location:** Pune, India
+- 📍 **Location:** Pune, India
 - 🔭 **Currently Working On:** Agentic AI and Graph-Enhanced Hybrid RAG
 - 📚 **Currently Pursuing:** IBM Agentic AI and RAG Professional Certificate
 - 🌱 **Currently Exploring:** LLM Fine-Tuning, Model Optimization, Advanced RAG and MLOps
@@ -64,30 +36,22 @@ I am passionate about developing intelligent applications using Machine Learning
 
 ---
 
-<!-- ===================================================== -->
-<!--                  AREAS OF SPECIALIZATION              -->
-<!-- ===================================================== -->
-
 ## 🎯 Areas of Specialization
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-4338CA?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Machine%20Learning-2563EB?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Deep%20Learning-7C3AED?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Generative%20AI-0891B2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Agentic%20AI-059669?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/RAG-D97706?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LLMs%20%26%20SLMs-6366F1?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/NLP-DB2777?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Computer%20Vision-0F766E?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/AI%20Security-DC2626?style=for-the-badge"/>
+<p>
+  <img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-4338CA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MACHINE%20LEARNING-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DEEP%20LEARNING-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/GENERATIVE%20AI-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AGENTIC%20AI-059669?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-D97706?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLMS%20%26%20SLMS-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/NLP-DB2777?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/COMPUTER%20VISION-0F766E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI%20SECURITY-DC2626?style=for-the-badge" />
 </p>
 
 ---
-
-<!-- ===================================================== -->
-<!--                      TECH STACK                       -->
-<!-- ===================================================== -->
 
 ## 🛠️ Languages, Frameworks & Technologies
 
@@ -95,162 +59,186 @@ My technical toolkit includes technologies used across independent projects, aca
 
 ### 💻 Programming & Query Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+</p>
 
 ### 🧠 Generative AI, LLMs & SLMs
 
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Transformers](https://img.shields.io/badge/Transformers-FF9D00?style=for-the-badge&logo=huggingface&logoColor=black)
-![LLMs](https://img.shields.io/badge/Large%20Language%20Models-6366F1?style=for-the-badge)
-![SLMs](https://img.shields.io/badge/Small%20Language%20Models-7C3AED?style=for-the-badge)
-![Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Llama](https://img.shields.io/badge/Meta%20Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white)
-![Granite](https://img.shields.io/badge/IBM%20Granite-054ADA?style=for-the-badge&logo=ibm&logoColor=white)
-![Watsonx](https://img.shields.io/badge/IBM%20watsonx.ai-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
-![Multimodal AI](https://img.shields.io/badge/Multimodal%20AI-0891B2?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=for-the-badge)
-![LLM Integration](https://img.shields.io/badge/LLM%20Integration-4338CA?style=for-the-badge)
+<p>
+  <img src="https://img.shields.io/badge/HUGGING%20FACE-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/TRANSFORMERS-FF9D00?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/LARGE%20LANGUAGE%20MODELS-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SMALL%20LANGUAGE%20MODELS-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/GOOGLE%20GEMINI-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/OPENAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/META%20LLAMA-0467DF?style=for-the-badge&logo=meta&logoColor=white" />
+  <img src="https://img.shields.io/badge/IBM%20GRANITE-054ADA?style=for-the-badge&logo=ibm&logoColor=white" />
+  <img src="https://img.shields.io/badge/IBM%20WATSONX.AI-0F62FE?style=for-the-badge&logo=ibm&logoColor=white" />
+  <img src="https://img.shields.io/badge/MULTIMODAL%20AI-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PROMPT%20ENGINEERING-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLM%20INTEGRATION-4338CA?style=for-the-badge" />
+</p>
 
 ### 🤖 Agentic AI & Orchestration
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-6366F1?style=for-the-badge)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7C3AED?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-0891B2?style=for-the-badge)
-![Multi Agent](https://img.shields.io/badge/Multi--Agent%20Systems-059669?style=for-the-badge)
-![Tool Calling](https://img.shields.io/badge/Tool%20Calling-D97706?style=for-the-badge)
-![Agent Orchestration](https://img.shields.io/badge/Agent%20Orchestration-4338CA?style=for-the-badge)
-![Agent Security](https://img.shields.io/badge/Agent%20Security-DC2626?style=for-the-badge)
-![Structured Outputs](https://img.shields.io/badge/Structured%20Outputs-0F766E?style=for-the-badge)
+<p>
+  <img src="https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
+  <img src="https://img.shields.io/badge/LANGGRAPH-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLAMAINDEX-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI%20AGENTS-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MULTI--AGENT%20SYSTEMS-059669?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TOOL%20CALLING-D97706?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AGENT%20ORCHESTRATION-4338CA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AGENT%20SECURITY-DC2626?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STRUCTURED%20OUTPUTS-0F766E?style=for-the-badge" />
+</p>
 
-### 🔍 RAG & Advanced Information Retrieval
+### 🔎 RAG & Advanced Information Retrieval
 
-![RAG](https://img.shields.io/badge/RAG-2563EB?style=for-the-badge)
-![Hybrid RAG](https://img.shields.io/badge/Hybrid%20RAG-0891B2?style=for-the-badge)
-![BM25](https://img.shields.io/badge/BM25-7C3AED?style=for-the-badge)
-![Semantic Search](https://img.shields.io/badge/Semantic%20Search-059669?style=for-the-badge)
-![Keyword Search](https://img.shields.io/badge/Keyword%20Search-0369A1?style=for-the-badge)
-![Query Fusion](https://img.shields.io/badge/Query%20Fusion-4338CA?style=for-the-badge)
-![Recursive Retrieval](https://img.shields.io/badge/Recursive%20Retrieval-DB2777?style=for-the-badge)
-![Auto Merging](https://img.shields.io/badge/Auto--Merging%20Retrieval-6366F1?style=for-the-badge)
-![Chunking](https://img.shields.io/badge/Document%20Chunking-D97706?style=for-the-badge)
-![Document QA](https://img.shields.io/badge/Document%20QA-0F766E?style=for-the-badge)
-![Retrieval Pipelines](https://img.shields.io/badge/Retrieval%20Pipelines-475569?style=for-the-badge)
+<p>
+  <img src="https://img.shields.io/badge/RAG-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/HYBRID%20RAG-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BM25-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SEMANTIC%20SEARCH-059669?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/KEYWORD%20SEARCH-0369A1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/QUERY%20FUSION-4338CA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RECURSIVE%20RETRIEVAL-DB2777?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AUTO--MERGING%20RETRIEVAL-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DOCUMENT%20CHUNKING-D97706?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DOCUMENT%20QA-0F766E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RETRIEVAL%20PIPELINES-475569?style=for-the-badge" />
+</p>
 
-### 🗄️ Vector Databases & Embeddings
+### 🗂️ Vector Databases & Embeddings
 
-![ChromaDB](https://img.shields.io/badge/ChromaDB-F97316?style=for-the-badge)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
-![BGE](https://img.shields.io/badge/BGE%20Embeddings-7C3AED?style=for-the-badge)
-![Text Embeddings](https://img.shields.io/badge/Text%20Embeddings-059669?style=for-the-badge)
-![Vector Indexing](https://img.shields.io/badge/Vector%20Indexing-0891B2?style=for-the-badge)
-![Similarity Search](https://img.shields.io/badge/Similarity%20Search-4338CA?style=for-the-badge)
+<p>
+  <img src="https://img.shields.io/badge/CHROMADB-F97316?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BGE%20EMBEDDINGS-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TEXT%20EMBEDDINGS-059669?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/VECTOR%20INDEXING-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SIMILARITY%20SEARCH-4338CA?style=for-the-badge" />
+</p>
 
 ### 📝 Natural Language Processing
 
-![NLP](https://img.shields.io/badge/NLP-2563EB?style=for-the-badge)
-![Transformer Architecture](https://img.shields.io/badge/Transformer%20Architecture-7C3AED?style=for-the-badge)
-![Tokenization](https://img.shields.io/badge/Tokenization-0891B2?style=for-the-badge)
-![Text Classification](https://img.shields.io/badge/Text%20Classification-4338CA?style=for-the-badge)
-![Sentiment Analysis](https://img.shields.io/badge/Sentiment%20Analysis-DB2777?style=for-the-badge)
-![Question Answering](https://img.shields.io/badge/Question%20Answering-0F766E?style=for-the-badge)
-![Text Preprocessing](https://img.shields.io/badge/Text%20Preprocessing-475569?style=for-the-badge)
+<p>
+  <img src="https://img.shields.io/badge/NLP-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TRANSFORMER%20ARCHITECTURE-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TOKENIZATION-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TEXT%20CLASSIFICATION-4338CA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SENTIMENT%20ANALYSIS-DB2777?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/QUESTION%20ANSWERING-0F766E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TEXT%20PREPROCESSING-475569?style=for-the-badge" />
+</p>
 
 ### 📊 Machine Learning & Statistical Modeling
 
-![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge)
-![SVM](https://img.shields.io/badge/SVM-6366F1?style=for-the-badge)
-![Random Forest](https://img.shields.io/badge/Random%20Forest-059669?style=for-the-badge)
-![Classification](https://img.shields.io/badge/Classification-2563EB?style=for-the-badge)
-![Regression](https://img.shields.io/badge/Regression-7C3AED?style=for-the-badge)
-![Clustering](https://img.shields.io/badge/Clustering-0891B2?style=for-the-badge)
-![Time Series](https://img.shields.io/badge/Time%20Series%20Analysis-D97706?style=for-the-badge)
-![Feature Engineering](https://img.shields.io/badge/Feature%20Engineering-4338CA?style=for-the-badge)
-![Model Evaluation](https://img.shields.io/badge/Model%20Evaluation-DC2626?style=for-the-badge)
-![Hyperparameter Tuning](https://img.shields.io/badge/Hyperparameter%20Tuning-0F766E?style=for-the-badge)
-![Statistical Analysis](https://img.shields.io/badge/Statistical%20Analysis-475569?style=for-the-badge)
+<p>
+  <img src="https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/LIGHTGBM-02569B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SVM-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RANDOM%20FOREST-059669?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CLASSIFICATION-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/REGRESSION-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CLUSTERING-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TIME%20SERIES%20ANALYSIS-D97706?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FEATURE%20ENGINEERING-4338CA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MODEL%20EVALUATION-DC2626?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/HYPERPARAMETER%20TUNING-0F766E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATISTICAL%20ANALYSIS-475569?style=for-the-badge" />
+</p>
 
 ### 👁️ Deep Learning & Computer Vision
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=ultralytics&logoColor=white)
-![CNN](https://img.shields.io/badge/CNN-7C3AED?style=for-the-badge)
-![ViT](https://img.shields.io/badge/Vision%20Transformers-0891B2?style=for-the-badge)
-![Transfer Learning](https://img.shields.io/badge/Transfer%20Learning-059669?style=for-the-badge)
-![Image Classification](https://img.shields.io/badge/Image%20Classification-2563EB?style=for-the-badge)
-![Object Detection](https://img.shields.io/badge/Object%20Detection-4338CA?style=for-the-badge)
-![Face Recognition](https://img.shields.io/badge/Face%20Recognition-DB2777?style=for-the-badge)
+<p>
+  <img src="https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/KERAS-D00000?style=for-the-badge&logo=keras&logoColor=white" />
+  <img src="https://img.shields.io/badge/OPENCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/YOLOV8-111F68?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CNN-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/VISION%20TRANSFORMERS-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TRANSFER%20LEARNING-059669?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/IMAGE%20CLASSIFICATION-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OBJECT%20DETECTION-4338CA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FACE%20RECOGNITION-DB2777?style=for-the-badge" />
+</p>
 
 ### 📈 Data Science & Analytics
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-0891B2?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![QuickSight](https://img.shields.io/badge/AWS%20QuickSight-232F3E?style=for-the-badge)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/SCIPY-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" />
+  <img src="https://img.shields.io/badge/MATPLOTLIB-11557C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SEABORN-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/POWER%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/AWS%20QUICKSIGHT-232F3E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/JUPYTER-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
+</p>
 
 ### ⚙️ Backend Development, APIs & Data Extraction
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-2563EB?style=for-the-badge)
-![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-43B02A?style=for-the-badge)
-![Requests](https://img.shields.io/badge/Requests-3776AB?style=for-the-badge)
-![PyMuPDF](https://img.shields.io/badge/PyMuPDF-DC2626?style=for-the-badge)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
-![Web Scraping](https://img.shields.io/badge/Web%20Scraping-059669?style=for-the-badge)
+<p>
+  <img src="https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/FLASK-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/PYDANTIC-E92063?style=for-the-badge&logo=pydantic&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST%20APIS-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BEAUTIFULSOUP-43B02A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/REQUESTS-3776AB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PYMUPDF-DC2626?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" />
+  <img src="https://img.shields.io/badge/WEB%20SCRAPING-059669?style=for-the-badge" />
+</p>
 
 ### 🛢️ Databases
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MONGODB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+</p>
 
 ### ☁️ Cloud Computing & Deployment
 
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Cloud Run](https://img.shields.io/badge/Cloud%20Run-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Secret Manager](https://img.shields.io/badge/Secret%20Manager-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Artifact Registry](https://img.shields.io/badge/Artifact%20Registry-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS%20Cloud%20Foundations-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/GOOGLE%20CLOUD-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/CLOUD%20RUN-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/SECRET%20MANAGER-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/ARTIFACT%20REGISTRY-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS%20CLOUD%20FOUNDATIONS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+  <img src="https://img.shields.io/badge/VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+</p>
 
 ### 🌐 Web Development & Design
 
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/REACT-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/BOOTSTRAP-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+  <img src="https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+</p>
 
 ### 🔧 Developer Tools & Testing
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![uv](https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20CODE-007ACC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/UV-DE5FE9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PYTEST-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
+</p>
 
 ---
-
-<!-- ===================================================== -->
-<!--                   FEATURED PROJECTS                   -->
-<!-- ===================================================== -->
 
 ## 🚀 Featured Projects
 
@@ -267,7 +255,7 @@ An AI security framework combining deterministic and semantic analysis to evalua
 `Python` `Gemini` `FastAPI` `Streamlit` `GCP`
 
 <a href="https://github.com/Navneetkumar353/SkillShield">
-<img src="https://img.shields.io/badge/View%20Repository-6366F1?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-6D5EF3?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -283,7 +271,7 @@ An intelligent agricultural solution combining computer vision and Generative AI
 `YOLOv8` `Deep Learning` `Generative AI`
 
 <a href="https://github.com/Navneetkumar353/AgriScan">
-<img src="https://img.shields.io/badge/View%20Repository-059669?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-059669?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -301,7 +289,7 @@ A document-based educational assistant using retrieval-augmented generation for 
 `Gemini` `FAISS` `RAG` `Streamlit`
 
 <a href="https://github.com/Navneetkumar353/EduBot---AI-Powered-Educational-Assistant">
-<img src="https://img.shields.io/badge/View%20Repository-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-0891B2?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -317,7 +305,7 @@ Hands-on exploration of stateful multi-agent systems, agent coordination and lan
 `Python` `LangGraph` `LLMs`
 
 <a href="https://github.com/Navneetkumar353/LangGraph--Building-Stateful-Multi-AI-Agents">
-<img src="https://img.shields.io/badge/View%20Repository-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-7C3AED?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -335,7 +323,7 @@ An AI-powered application focused on solving agricultural challenges through mac
 `Machine Learning` `Computer Vision` `AI`
 
 <a href="https://github.com/Navneetkumar353/Smart-Agriculture-Application">
-<img src="https://img.shields.io/badge/View%20Repository-D97706?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-D97706?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -351,7 +339,7 @@ An AI-powered resume analysis application using Gemini Vision to extract and eva
 `Python` `Gemini Vision` `Multimodal AI`
 
 <a href="https://github.com/Navneetkumar353/ATS-Resume-Analyzer-using-Gemini-Vision">
-<img src="https://img.shields.io/badge/View%20Repository-DB2777?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-DB2777?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -367,7 +355,7 @@ A machine learning-based security system incorporating facial recognition and au
 `Machine Learning` `OpenCV` `Computer Vision`
 
 <a href="https://github.com/Navneetkumar353/Machine-Learning-Based-Security-System-For-Office-Premises">
-<img src="https://img.shields.io/badge/View%20Repository-DC2626?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-DC2626?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -381,7 +369,7 @@ Statistical modeling and time series forecasting to analyze temporal patterns in
 `Python` `Time Series` `Statistical Modeling`
 
 <a href="https://github.com/Navneetkumar353/Time-Series-Analysis-I-MA-641">
-<img src="https://img.shields.io/badge/View%20Repository-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-2563EB?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -390,22 +378,17 @@ Statistical modeling and time series forecasting to analyze temporal patterns in
 
 <p align="center">
   <a href="https://github.com/Navneetkumar353?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
-<!-- ===================================================== -->
-<!--                  CURRENT DEVELOPMENT                  -->
-<!-- ===================================================== -->
-
 ## 🔬 Currently Working On
 
 ### DocuGraph — Graph-Enhanced Hybrid RAG
 
-![Status](https://img.shields.io/badge/Status-In%20Development-F59E0B?style=flat-square)
-![Domain](https://img.shields.io/badge/Domain-Legal%20AI-6366F1?style=flat-square)
+`Status: In Development` &nbsp; `Domain: Legal AI`
 
 Developing a graph-enhanced retrieval-augmented generation system for legal documents and judicial judgments.
 
@@ -423,15 +406,11 @@ The planned architecture combines:
 
 ---
 
-<!-- ===================================================== -->
-<!--                    KAGGLE PROJECTS                    -->
-<!-- ===================================================== -->
-
 ## 📓 Kaggle Projects & Research
 
 <p align="center">
   <a href="https://www.kaggle.com/enavaneetkumar">
-    <img src="https://img.shields.io/badge/Explore%20My%20Kaggle%20Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
+    <img src="https://img.shields.io/badge/EXPLORE%20MY%20KAGGLE%20PROFILE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
   </a>
 </p>
 
@@ -444,25 +423,23 @@ I participate in AI-focused learning programs and capstone projects, exploring p
 
 ### Kaggle Learning & Achievements
 
-[![AI Agents](https://img.shields.io/badge/Google%20%26%20Kaggle-AI%20Agents%20Intensive-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/certification/badges/enavaneetkumar/105)
+<p>
+  <a href="https://www.kaggle.com/certification/badges/enavaneetkumar/105">
+    <img src="https://img.shields.io/badge/GOOGLE%20%26%20KAGGLE-AI%20AGENTS%20INTENSIVE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
+  </a>
+</p>
 
-[![Vibe Coding](https://img.shields.io/badge/Google%20%26%20Kaggle-Intensive%20Vibe%20Coding-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://www.kaggle.com/certification/badges/enavaneetkumar/108)
+<p>
+  <a href="https://www.kaggle.com/certification/badges/enavaneetkumar/108">
+    <img src="https://img.shields.io/badge/GOOGLE%20%26%20KAGGLE-INTENSIVE%20VIBE%20CODING-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-<!-- ===================================================== -->
-<!--                    CERTIFICATIONS                     -->
-<!-- ===================================================== -->
-
 ## 🎓 Certifications & Professional Development
 
-### 🚀 Currently Pursuing
-
-<p>
-  <img src="https://img.shields.io/badge/IBM-054ADA?style=for-the-badge&logo=ibm&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Status-In%20Progress-F59E0B?style=for-the-badge"/>
-</p>
+### 🚀 Pursuing
 
 **IBM Agentic AI and RAG Professional Certificate**
 
@@ -489,15 +466,11 @@ Focused on developing practical expertise in AI agents, LLM applications, advanc
 
 <p align="center">
   <a href="https://www.linkedin.com/in/navaneetkumarediga/details/certifications/">
-    <img src="https://img.shields.io/badge/View%20All%20Certifications-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/VIEW%20ALL%20CERTIFICATIONS-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
 ---
-
-<!-- ===================================================== -->
-<!--                    CONTINUOUS LEARNING                -->
-<!-- ===================================================== -->
 
 ## 📚 Continuous Learning & Exploration
 
@@ -514,13 +487,7 @@ I am continuously expanding my knowledge through practical projects, professiona
 | **AI Evaluation & Safety** | LangSmith, guardrails, agent reliability, evaluation frameworks |
 | **Vector Databases** | Exploring Pinecone and Qdrant |
 
-These represent my ongoing learning roadmap and areas of exploration.
-
 ---
-
-<!-- ===================================================== -->
-<!--                       EDUCATION                       -->
-<!-- ===================================================== -->
 
 ## 🎓 Education
 
@@ -530,10 +497,6 @@ These represent my ongoing learning roadmap and areas of exploration.
 | **Bachelor of Science in Computer Science** | Savitribai Phule Pune University, India |
 
 ---
-
-<!-- ===================================================== -->
-<!--                      ACHIEVEMENTS                     -->
-<!-- ===================================================== -->
 
 ## 🏆 Achievements & Recognition
 
@@ -555,10 +518,6 @@ These represent my ongoing learning roadmap and areas of exploration.
 
 ---
 
-<!-- ===================================================== -->
-<!--                      LET'S CONNECT                    -->
-<!-- ===================================================== -->
-
 ## 🤝 Let's Connect
 
 <p align="center">
@@ -567,16 +526,16 @@ These represent my ongoing learning roadmap and areas of exploration.
 
 <p align="center">
   <a href="https://navaneet-kumar-ediga-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-6D5EF3?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/navaneetkumarediga/">
-    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://www.kaggle.com/enavaneetkumar">
-    <img src="https://img.shields.io/badge/Follow%20on%20Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
+    <img src="https://img.shields.io/badge/FOLLOW%20ON%20KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
   </a>
   <a href="mailto:navaneetkumarediga@gmail.com">
-    <img src="https://img.shields.io/badge/Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/CONTACT%20ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
@@ -588,4 +547,6 @@ These represent my ongoing learning roadmap and areas of exploration.
   ⭐ Feel free to explore my repositories and connect with me!
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4338CA,100:06B6D4&height=120&section=footer" width="100%"/>
+<p align="center">
+  <img src="./assets/footer.svg" alt="Footer" width="100%" />
+</p>
