@@ -4,7 +4,7 @@
 <!-- ===================================================== -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4338CA,100:06B6D4&height=230&section=header&text=Navaneet%20Kumar%20Ediga&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%7C%20Data%20Scientist&descAlignY=56&descSize=22" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4338CA,100:06B6D4&height=230&section=header&text=Navaneet%20Kumar%20Ediga&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%2FML%20Engineer%20%26%20Data%20Scientist&descAlignY=56&descSize=22" width="100%" />
 </p>
 
 <p align="center">
@@ -49,7 +49,7 @@
 
 ## 👨‍💻 About Me
 
-I am an **AI Engineer and Data Scientist** with a Master's degree in Data Science from Stevens Institute of Technology, USA.
+I am an **AI/ML Engineer and Data Scientist** with a Master's degree in Data Science from Stevens Institute of Technology, USA.
 
 I am passionate about developing intelligent applications using Machine Learning, Deep Learning, Generative AI and Agentic AI. My interests lie in building end-to-end AI systems, integrating language models, designing retrieval pipelines and developing practical AI solutions for real-world problems.
 
