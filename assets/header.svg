@@ -1,0 +1,39 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="30%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M0 0 H900 V225 Q675 300 450 225 T0 240 Z" fill="url(#bg)"/>
+
+  <g fill="#ffffff" opacity="0.15">
+    <circle cx="40" cy="40" r="3"/>
+    <circle cx="120" cy="160" r="3"/>
+    <circle cx="220" cy="40" r="2"/>
+    <circle cx="780" cy="50" r="3"/>
+    <circle cx="850" cy="140" r="3"/>
+    <circle cx="690" cy="180" r="2"/>
+  </g>
+
+  <text x="450" y="85" text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        font-size="45" font-weight="700" fill="#ffffff">
+    Navaneet Kumar Ediga
+  </text>
+
+  <text x="450" y="135" text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        font-size="28" font-weight="600" fill="#e0e7ff">
+    AI/ML Engineer &amp; Data Scientist
+  </text>
+
+  <text x="450" y="180" text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        font-size="19" fill="#a5f3fc">
+    M.S. Data Science | Stevens Institute of Technology
+  </text>
+</svg>
